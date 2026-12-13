@@ -1,0 +1,14 @@
+version: 1
+project:
+  title: 量潮咨询管理标准
+  description: 量潮咨询管理标准 - 领域的规范与标准集合。
+  keywords: [量潮, 咨询管理, 标准]
+  authors:
+    - name: 量潮科技
+  license: CC-BY-4.0
+  toc:
+    - file: index.md
+site:
+  template: book-theme
+  options:
+    folders: true
